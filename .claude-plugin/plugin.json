@@ -1,0 +1,9 @@
+{
+  "name": "cockpit-developer",
+  "version": "1.0.0",
+  "description": "Skill for developing Cockpit plugins and extensions for the Linux server management web UI",
+  "author": {
+    "name": "dl_romero@outlook.com"
+  },
+  "keywords": ["cockpit", "linux", "sysadmin", "plugin", "dbus", "patternfly"]
+}
